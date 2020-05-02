@@ -1,5 +1,6 @@
 # Deployment
 
+```
 export CLUSTER_NAME=
 export PROJECT_NAME=
 export IMAGE_NAME=                      # such as: core-service-h2:0.0.1-SNAPSHOT
@@ -28,3 +29,4 @@ kubectl get services
 
 # decrease nodes
 # gcloud container clusters resize core-cluster --region europe-west4 --num-nodes=0
+```
